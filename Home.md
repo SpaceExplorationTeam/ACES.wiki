@@ -1,0 +1,2 @@
+05/12/2018
+We are ready for our launch. Predictions for the weather lead us to conclude that we will be able to next Saturday on 05/19/2018 at 1200 hours PT. This will be the initial test for our ACES device. The flight time will be six hours and is predicted to fly east from Linn-Benton Community College to eastern Oregon. 
